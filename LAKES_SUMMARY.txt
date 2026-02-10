@@ -1,0 +1,57 @@
+Lake Name                           County          Species  Method    
+===========================================================================
+Green Lake Green Lake                               9        unknown   
+the Pike Chain of Lakes             Bayfield        8        unknown   
+Oneida Thunder                                      7        unknown   
+Florence Halsey Lake                                7        unknown   
+Green Lake Little%20Green Lake                      6        unknown   
+Florence Spread Eagle Chain                         6        unknown   
+Lake Namakagon*                     Bayfield        6        unknown   
+Columbia Sauk Lake Wisconsin                        6        unknown   
+Stone Lake                          Washburn        5        unknown   
+Oneida Crescent                                     5        unknown   
+Florence Long Lake_                                 5        unknown   
+Lake Nebagamon                      Douglas         5        unknown   
+Stone Lake                          Washburn        5        unknown   
+LAKE MONTANIS                       BARRON          5        unknown   
+Forest Franklin Lake                                5        unknown   
+Poskin Lake                         Barron          5        unknown   
+Oneida Pelican                                      5        unknown   
+Lower Turtle Lake                   Barron          4        unknown   
+Green Lake Puckaway                                 4        unknown   
+Amnicon Lake                        Douglas         4        unknown   
+Shawano White Clay                                  4        unknown   
+Barron Silver Lake                                  4        unknown   
+Upper Turtle Lake                   Barron          3        unknown   
+Big Moon Lake                       Barron          3        unknown   
+Bear Lake                           Barron          3        unknown   
+Granite Lake                        Barron          3        unknown   
+Polk Wapogasset%26Bear Trap Lakes                   3        unknown   
+Oneida Willow                                       3        unknown   
+Duck Lake                           Barron          3        unknown   
+Sauk Devils Lake                                    3        unknown   
+Camelot Lake                        Adams           3        unknown   
+Spooner Lake                        Washburn        3        unknown   
+Ward Lake                           Polk            2        unknown   
+Lake Arrowhead                      Adams           2        unknown   
+Oconto Anderson Lake                                2        unknown   
+the Big Eau Pleine Reservoir        Marathon        2        unknown   
+Columbia Lazy Lake                                  2        unknown   
+MOQUAH Lake                         ASHLAND         2        unknown   
+Washburn Minong                                     2        unknown   
+SPIDER Lake                         ASHLAND         2        unknown   
+Shawno Shawano Lake                                 2        unknown   
+Florence Patten Lake                                2        unknown   
+Upper Eau Claire Lake               Bayfield        1        unknown   
+Dodge Lake Emily                                    1        unknown   
+Diamond Lake                        Bayfield        1        unknown   
+ENGLISH Lake                        ASHLAND         1        unknown   
+Oneida Boom-Rhinelander                             1        unknown   
+Polk Bone Muskellunge                               1        unknown   
+Manitowoc Silver Lake                               1        unknown   
+Jefferson Rock Lake                                 1        unknown   
+Oconto Wheeler Lake                                 1        unknown   
+Iron Island                                         1        unknown   
+Iowa Ludden                                         1        unknown   
+
+=== TOTAL: 53 lakes with fisheries data ===
