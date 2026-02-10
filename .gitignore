@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data files (too large for git)
+data/raw/*.pdf
+data/processed/*.json
+data/processed/*.csv
+
+# Config with secrets
+config/config.yaml
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store

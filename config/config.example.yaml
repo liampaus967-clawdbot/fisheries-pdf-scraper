@@ -1,0 +1,57 @@
+# Fisheries PDF Scraper Configuration
+
+# Database connection
+database:
+  host: river-router-db.c6xmmyu04pdo.us-east-1.rds.amazonaws.com
+  port: 5432
+  name: river_router
+  user: river_router
+  # password: (set via PGPASSWORD environment variable)
+
+# Anthropic API (optional - for LLM extraction)
+# anthropic_api_key: sk-ant-... (or set ANTHROPIC_API_KEY env var)
+
+# State-specific parsing rules
+states:
+  WI:
+    name: Wisconsin
+    agency: Wisconsin DNR
+    report_url_pattern: "https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/Reports_{county}{lake}{year}*.pdf"
+    table_keywords:
+      - "Species"
+      - "Number Caught"
+      - "Average Length"
+      - "CPUE"
+    date_formats:
+      - "%B %d, %Y"
+      - "%m/%d/%Y"
+  
+  MN:
+    name: Minnesota
+    agency: Minnesota DNR
+    report_url_pattern: "https://files.dnr.state.mn.us/areas/fisheries/*/surveys/*.pdf"
+    table_keywords:
+      - "Species"
+      - "Gill Net"
+      - "Trap Net"
+      - "Length"
+    date_formats:
+      - "%B %Y"
+      - "%Y"
+
+# Species name normalization
+species_aliases:
+  "LMB": "Largemouth Bass"
+  "SMB": "Smallmouth Bass"
+  "WAE": "Walleye"
+  "NOP": "Northern Pike"
+  "MUE": "Muskellunge"
+  "BLG": "Bluegill"
+  "YEP": "Yellow Perch"
+  "BLC": "Black Crappie"
+  "WHC": "White Crappie"
+
+# Output settings
+output:
+  format: json  # json, csv, or database
+  directory: data/processed
