@@ -200,7 +200,19 @@ PDF TEXT:
             'raw_text': None
         }
         
-        # Method 1: Try Camelot
+        # Extract text first (needed for LLM)
+        text = self.extract_text_pdfplumber(pdf_path)
+        result['raw_text'] = text[:5000] if text else None
+        
+        # If LLM mode enabled, use it directly (best results)
+        if self.use_llm and text:
+            structured = self.extract_with_llm(pdf_path, text)
+            if structured:
+                result['extraction_method'] = 'llm'
+                result['structured_data'] = structured
+                return result
+        
+        # Fallback: Try Camelot
         tables = self.extract_tables_camelot(pdf_path)
         if tables:
             fish_tables = self.identify_fish_tables(tables)
@@ -209,25 +221,13 @@ PDF TEXT:
                 result['tables'] = [df.to_dict() for df in fish_tables]
                 return result
         
-        # Method 2: Try Tabula
+        # Fallback: Try Tabula
         tables = self.extract_tables_tabula(pdf_path)
         if tables:
             fish_tables = self.identify_fish_tables(tables)
             if fish_tables:
                 result['extraction_method'] = 'tabula'
                 result['tables'] = [df.to_dict() for df in fish_tables]
-                return result
-        
-        # Method 3: Extract text
-        text = self.extract_text_pdfplumber(pdf_path)
-        result['raw_text'] = text[:5000] if text else None
-        
-        # Method 4: LLM extraction (if enabled and text available)
-        if self.use_llm and text:
-            structured = self.extract_with_llm(pdf_path, text)
-            if structured:
-                result['extraction_method'] = 'llm'
-                result['structured_data'] = structured
                 return result
         
         result['extraction_method'] = 'text_only'
